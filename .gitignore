@@ -1,69 +1,14 @@
-# Environment variables & secrets
-.env
-.env.local
-.env.staging
-.env.production
-*.env
-
-# Security Keys & SSL
-*.key
-*.pem
-*.crt
-*.pfx
-
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-env/
-venv/
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-!frontend/src/lib/
-lib64/
-parts/
-sdist/
-var/
-*.egg-info/
-.installed.cfg
-*.egg
-.pytest_cache/
-.coverage
-htmlcov/
-
-# Node
 node_modules/
+.venv/
+__pycache__/
 .next/
-out/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-.pnpm-debug.log*
-
-# Logs
-*.log
-logs/
-
-# Database, Backups & Uploads
-*.sqlite3
-*.db
+.env
+.env.*
 uploads/
-backups/
+private_storage/
 scratch/
-postgres_data/
-redis_data/
-test-results/
-playwright-report/
-
-# OS / IDE
-.DS_Store
-Thumbs.db
-.vscode/
-.idea/
+*.db
+*.cookies
+coolify-cookies.txt
+*.log
+e2e/test-results/
